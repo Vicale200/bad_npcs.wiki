@@ -1,4 +1,4 @@
-### **DARK KNIGHT**
+# **DARK KNIGHT**
 
 He has 3 phases ---> **DARK-SCARLET-LAST**. You can find this knight on ancient ruins structure.
 
