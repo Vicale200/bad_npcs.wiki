@@ -4,4 +4,5 @@
 * ENTITIES
 * * [BIG KNIGHT](https://github.com/Vicale200/bad_npcs/wiki/Big-Knight)
 * * [COPPER GUARD](https://github.com/Vicale200/bad_npcs/wiki/Copper-Guard)
+* * [BANDIT](https://github.com/Vicale200/bad_npcs/wiki/Bandit)
 * * [DARK KNIGHT](https://github.com/Vicale200/bad_npcs/wiki/Dark-Knight)
