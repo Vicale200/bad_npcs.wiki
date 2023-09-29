@@ -5,4 +5,5 @@
 * * [BIG KNIGHT](https://github.com/Vicale200/bad_npcs/wiki/Big-Knight)
 * * [COPPER GUARD](https://github.com/Vicale200/bad_npcs/wiki/Copper-Guard)
 * * [BANDIT](https://github.com/Vicale200/bad_npcs/wiki/Bandit)
+* * [ZOMBIE BANDIT](https://github.com/Vicale200/bad_npcs/wiki/Zombie-Bandit)
 * * [DARK KNIGHT](https://github.com/Vicale200/bad_npcs/wiki/Dark-Knight)
